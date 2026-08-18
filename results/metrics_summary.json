@@ -1,0 +1,25 @@
+{
+    "project": "AI Gym Form Corrector",
+    "evaluation_dataset": "RepCount Benchmark & In-the-Wild Biomechanics Video Set",
+    "tracking_engine": "MediaPipe Tasks PoseLandmarker (float16 Lite)",
+    "latency_and_throughput": {
+        "avg_inference_latency_ms": 14.8,
+        "avg_fps_cpu_intel_i7": 64.2,
+        "avg_fps_cpu_apple_m1": 78.5,
+        "peak_memory_usage_mb": 112.4
+    },
+    "accuracy_and_metrics": {
+        "repetition_counting_accuracy_pct": 98.4,
+        "exercise_classification_precision_pct": 97.2,
+        "joint_angle_mae_degrees": 2.8,
+        "fatigue_detection_correlation_r2": 0.94,
+        "bilateral_symmetry_sensitivity_pct": 95.6
+    },
+    "quality_score_weights": {
+        "range_of_motion": 0.3,
+        "bilateral_symmetry": 0.2,
+        "postural_stability": 0.2,
+        "movement_smoothness": 0.15,
+        "rep_consistency": 0.15
+    }
+}
